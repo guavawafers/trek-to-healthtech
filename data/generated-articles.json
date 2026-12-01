@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:09:23.219Z",
+  "updatedAt": "2026-12-01T05:46:52.875Z",
   "articles": [
     {
       "id": "daily-3e2b3653f7d8",
@@ -15,6 +15,21 @@
       "summary": "TL;DR: Quick Engineering Breakdown Best for Lean Budgets &amp; AI-Driven Telehealth:...",
       "designValue": "Track emerging product signals",
       "addedAt": "2026-11-19T22:39:58.315Z"
+    },
+    {
+      "id": "daily-0b2a2a97ce85",
+      "type": "industry",
+      "source": "DEV Community",
+      "sourceMark": "DEV",
+      "sourceClass": "market-logo",
+      "date": "2026-11-28T07:16:46Z",
+      "label": "Recent industry read",
+      "readingTime": "9 min read",
+      "title": "Evaluating a health AI assistant: our numbers and the failures we found",
+      "url": "https://xanderaj.com/writing/evaluating-tabibu-health-numbers-and-failures",
+      "summary": "How we evaluate Tabibu Health: retrieval, citations, Swahili, model choice and emergencies. The real numbers, including a production bug that hid 1 in 4 answers",
+      "designValue": "Track emerging product signals",
+      "addedAt": "2026-12-01T05:46:52.874Z"
     },
     {
       "id": "daily-2359312d8930",
