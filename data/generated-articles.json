@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:46:52.875Z",
+  "updatedAt": "2026-12-02T13:05:44.054Z",
   "articles": [
     {
       "id": "daily-3e2b3653f7d8",
@@ -15,6 +15,51 @@
       "summary": "TL;DR: Quick Engineering Breakdown Best for Lean Budgets &amp; AI-Driven Telehealth:...",
       "designValue": "Track emerging product signals",
       "addedAt": "2026-11-19T22:39:58.315Z"
+    },
+    {
+      "id": "daily-3520a881b395",
+      "type": "industry",
+      "source": "DEV Community",
+      "sourceMark": "DEV",
+      "sourceClass": "market-logo",
+      "date": "2026-12-01T13:33:02Z",
+      "label": "Recent industry read",
+      "readingTime": "3 min read",
+      "title": "Designing Safe Clinical AI Workflows: How to Architect Claude AI Pipelines Without Automating Clinical Risk",
+      "url": "https://dev.to/chirag_agrawal_a40b228356/designing-safe-clinical-ai-workflows-how-to-architect-claude-ai-pipelines-without-automating-1pk9",
+      "summary": "Most healthcare AI demos fail the moment they leave a sandbox. Why? Because real clinics don't need...",
+      "designValue": "Track emerging product signals",
+      "addedAt": "2026-12-02T13:05:44.053Z"
+    },
+    {
+      "id": "daily-17597d6d0c6b",
+      "type": "industry",
+      "source": "DEV Community",
+      "sourceMark": "DEV",
+      "sourceClass": "market-logo",
+      "date": "2026-12-01T06:38:25Z",
+      "label": "Recent industry read",
+      "readingTime": "4 min read",
+      "title": "Building Safe Telehealth Voice AI Agents: What to Automate and What to Restrict",
+      "url": "https://dev.to/vrunda_chauhan_a52cc23b11/building-safe-telehealth-voice-ai-agents-what-to-automate-and-what-to-restrict-hlj",
+      "summary": "Imagine deploying an AI voice agent for a telehealth platform. It handles appointment scheduling,...",
+      "designValue": "Track emerging product signals",
+      "addedAt": "2026-12-02T13:05:44.053Z"
+    },
+    {
+      "id": "daily-4830ff157521",
+      "type": "industry",
+      "source": "DEV Community",
+      "sourceMark": "DEV",
+      "sourceClass": "market-logo",
+      "date": "2026-11-30T18:35:48Z",
+      "label": "Recent industry read",
+      "readingTime": "3 min read",
+      "title": "How Telehealth Platforms Are Changing the Way People Access Primary Care",
+      "url": "https://dev.to/adfixagency/how-telehealth-platforms-are-changing-the-way-people-access-primary-care-26pg",
+      "summary": "Technology is transforming industries around the world, and healthcare is no exception. From...",
+      "designValue": "Track emerging product signals",
+      "addedAt": "2026-12-02T13:05:44.053Z"
     },
     {
       "id": "daily-0b2a2a97ce85",
@@ -135,36 +180,6 @@
       "summary": "A checklist for reading health AI benchmarks, using one chart I could not verify and one number from my own product that I would rather not have publi",
       "designValue": "Track emerging product signals",
       "addedAt": "2026-10-28T20:15:52.115Z"
-    },
-    {
-      "id": "daily-28c4f793c455",
-      "type": "industry",
-      "source": "DEV Community",
-      "sourceMark": "DEV",
-      "sourceClass": "market-logo",
-      "date": "2026-10-19T08:47:18Z",
-      "label": "Recent industry read",
-      "readingTime": "4 min read",
-      "title": "Building Telehealth That Handles Latency, EHR Integration, and HIPAA Safeguards",
-      "url": "https://dev.to/omjariwala/building-telehealth-that-handles-latency-ehr-integration-and-hipaa-safeguards-2f59",
-      "summary": "A telehealth app can pass every demo and still fail in production. The video freezes on a patient's...",
-      "designValue": "Track emerging product signals",
-      "addedAt": "2026-10-19T20:35:15.948Z"
-    },
-    {
-      "id": "daily-80eb714aa6ce",
-      "type": "industry",
-      "source": "DEV Community",
-      "sourceMark": "DEV",
-      "sourceClass": "market-logo",
-      "date": "2026-10-19T05:27:35Z",
-      "label": "Recent industry read",
-      "readingTime": "6 min read",
-      "title": "How to Develop HIPAA-Compliant AI Agents for Healthcare Workflows",
-      "url": "https://dev.to/biz4group2003/how-to-develop-hipaa-compliant-ai-agents-for-healthcare-workflows-2ci",
-      "summary": "Healthcare AI agents are evolving beyond chatbots that answer questions. They can now be designed to...",
-      "designValue": "Track emerging product signals",
-      "addedAt": "2026-10-19T20:35:15.948Z"
     },
     {
       "id": "daily-61c33a457a6a",
