@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:05:44.054Z",
+  "updatedAt": "2026-12-03T17:17:31.799Z",
   "articles": [
     {
       "id": "daily-3e2b3653f7d8",
@@ -15,6 +15,51 @@
       "summary": "TL;DR: Quick Engineering Breakdown Best for Lean Budgets &amp; AI-Driven Telehealth:...",
       "designValue": "Track emerging product signals",
       "addedAt": "2026-11-19T22:39:58.315Z"
+    },
+    {
+      "id": "daily-ccf74a49161b",
+      "type": "industry",
+      "source": "DEV Community",
+      "sourceMark": "DEV",
+      "sourceClass": "market-logo",
+      "date": "2026-12-03T12:52:06Z",
+      "label": "Recent industry read",
+      "readingTime": "4 min read",
+      "title": "How to Build a Teledermatology Platform: Photo Uploads, Clinical Workflows, and EHR Integration",
+      "url": "https://dev.to/sneh_desai/how-to-build-a-teledermatology-platform-photo-uploads-clinical-workflows-and-ehr-integration-5dl5",
+      "summary": "A practical guide to asynchronous consultations, secure medical image processing, dermatologist...",
+      "designValue": "Track emerging product signals",
+      "addedAt": "2026-12-03T17:17:31.798Z"
+    },
+    {
+      "id": "daily-784a498bf31c",
+      "type": "industry",
+      "source": "DEV Community",
+      "sourceMark": "DEV",
+      "sourceClass": "market-logo",
+      "date": "2026-12-03T12:46:35Z",
+      "label": "Recent industry read",
+      "readingTime": "4 min read",
+      "title": "Building a Compliant Telehealth Platform: 6 Regulatory Decisions That Shape Your Architecture",
+      "url": "https://dev.to/vrunda_chauhan_a52cc23b11/building-a-compliant-telehealth-platform-6-regulatory-decisions-that-shape-your-architecture-2416",
+      "summary": "A developer's guide to state-based provider routing, controlled-substance prescribing, HIPAA...",
+      "designValue": "Track emerging product signals",
+      "addedAt": "2026-12-03T17:17:31.798Z"
+    },
+    {
+      "id": "daily-061ce6a19665",
+      "type": "industry",
+      "source": "DEV Community",
+      "sourceMark": "DEV",
+      "sourceClass": "market-logo",
+      "date": "2026-12-02T12:32:45Z",
+      "label": "Recent industry read",
+      "readingTime": "4 min read",
+      "title": "How to Test Healthcare AI Before Production: A 6-Phase Validation Framework",
+      "url": "https://dev.to/sneh_desai/how-to-test-healthcare-ai-before-production-a-6-phase-validation-framework-4a0o",
+      "summary": "A practical guide to AI governance, local model evaluation, clinical safety testing, controlled...",
+      "designValue": "Track emerging product signals",
+      "addedAt": "2026-12-03T17:17:31.798Z"
     },
     {
       "id": "daily-3520a881b395",
@@ -135,51 +180,6 @@
       "summary": "Healthcare workers are power browser users. Between checking EHR systems, referencing clinical...",
       "designValue": "Track emerging product signals",
       "addedAt": "2026-11-05T21:28:02.910Z"
-    },
-    {
-      "id": "daily-772fc700c574",
-      "type": "industry",
-      "source": "DEV Community",
-      "sourceMark": "DEV",
-      "sourceClass": "market-logo",
-      "date": "2026-11-02T09:00:00Z",
-      "label": "Recent industry read",
-      "readingTime": "2 min read",
-      "title": "“Promising, now prove it”: how NICE's early value assessment works as a rulebook for health AI builders",
-      "url": "https://dev.to/xander-aj3/promising-now-prove-it-how-nices-early-value-assessment-works-as-a-rulebook-for-health-ai-429h",
-      "summary": "Who decides which health AI gets used? Not only the companies. NICE has a middle path between yes and no, and builders can design for it.",
-      "designValue": "Track emerging product signals",
-      "addedAt": "2026-11-02T23:06:20.464Z"
-    },
-    {
-      "id": "daily-708b683113f7",
-      "type": "industry",
-      "source": "DEV Community",
-      "sourceMark": "DEV",
-      "sourceClass": "market-logo",
-      "date": "2026-10-30T12:50:16Z",
-      "label": "Recent industry read",
-      "readingTime": "7 min read",
-      "title": "From Intake to Discharge: How to Build an Integrated Behavioral Health Clinical Workflow",
-      "url": "https://dev.to/nisha_verma_d28f0971cac5f/from-intake-to-discharge-how-to-build-an-integrated-behavioral-health-clinical-workflow-5bm5",
-      "summary": "A patient completes an intake assessment at a behavioral health clinic. The clinician documents...",
-      "designValue": "Track emerging product signals",
-      "addedAt": "2026-10-30T19:55:36.207Z"
-    },
-    {
-      "id": "daily-d71124448816",
-      "type": "industry",
-      "source": "DEV Community",
-      "sourceMark": "DEV",
-      "sourceClass": "market-logo",
-      "date": "2026-10-28T09:00:00Z",
-      "label": "Recent industry read",
-      "readingTime": "3 min read",
-      "title": "A benchmark score without a method is marketing: six checks for any health AI claim",
-      "url": "https://dev.to/xander-aj3/a-benchmark-score-without-a-method-is-marketing-six-checks-for-any-health-ai-claim-ln2",
-      "summary": "A checklist for reading health AI benchmarks, using one chart I could not verify and one number from my own product that I would rather not have publi",
-      "designValue": "Track emerging product signals",
-      "addedAt": "2026-10-28T20:15:52.115Z"
     },
     {
       "id": "daily-61c33a457a6a",
