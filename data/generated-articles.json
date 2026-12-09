@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:23:35.284Z",
+  "updatedAt": "2026-12-09T01:18:09.210Z",
   "articles": [
     {
       "id": "daily-3e2b3653f7d8",
@@ -182,6 +182,21 @@
       "addedAt": "2026-11-05T21:28:02.910Z"
     },
     {
+      "id": "daily-352103db4f45",
+      "type": "research",
+      "source": "International Journal of Advanced Research",
+      "sourceMark": "CR",
+      "sourceClass": "future-logo",
+      "date": "2026-12-09T00:00:00.000Z",
+      "label": "Recent research",
+      "readingTime": "Research paper",
+      "title": "Digital Health Record Systems and Administrative Performance in Government Health Centre IIIs in Mbarara City",
+      "url": "https://doi.org/10.37284/ijar.9.2.6519",
+      "summary": "This study examined the relationship between Digital Health Record Systems (DHRS) and administrative performance in Government Health Centre IIIs in Mbarara City, Uganda. Specifically, the study assessed the relationship between system accessibility and administrative performance, examined the relationship between…",
+      "designValue": "Review emerging evidence",
+      "addedAt": "2026-12-09T01:18:09.208Z"
+    },
+    {
       "id": "daily-61c33a457a6a",
       "type": "research",
       "source": "Annals of Global Health",
@@ -345,21 +360,6 @@
       "summary": "Recent research by Satyud Deb.",
       "designValue": "Review emerging evidence",
       "addedAt": "2026-11-08T19:41:12.043Z"
-    },
-    {
-      "id": "daily-cef7493a3217",
-      "type": "research",
-      "source": "Journal of the Endocrine Society",
-      "sourceMark": "CR",
-      "sourceClass": "future-logo",
-      "date": "2026-11-07T00:00:00.000Z",
-      "label": "Recent research",
-      "readingTime": "Research paper",
-      "title": "Improving the patient experience of adrenal vein sampling: a multicentre survey and counselling checklist",
-      "url": "https://doi.org/10.1210/jendso/bvag260",
-      "summary": "Abstract Objectives Adrenal vein sampling (AVS) is the recommended procedure for subtyping primary aldosteronism (PA), yet the patient experience is not well researched. As global guidelines now recommend broader PA screening, AVS demand is expected to rise. This study aimed to explore patient experiences of AVS to…",
-      "designValue": "Review emerging evidence",
-      "addedAt": "2026-11-07T19:25:41.549Z"
     }
   ]
 }
