@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:38:18.643Z",
+  "updatedAt": "2026-12-17T19:44:42.859Z",
   "articles": [
     {
       "id": "daily-3e2b3653f7d8",
@@ -210,21 +210,6 @@
       "summary": "The Lower Earth Orbit (LEO) space satellite telecommunications systems can advance global health goals through the expansion of digital connectivity, thereby accelerating the adoption of digital health technologies and improving telehealth access worldwide. However, the increasing complexity and rapid…",
       "designValue": "Review emerging evidence",
       "addedAt": "2026-11-27T23:27:27.836Z"
-    },
-    {
-      "id": "daily-aafca42ce7bf",
-      "type": "research",
-      "source": "Frontiers in Public Health",
-      "sourceMark": "CR",
-      "sourceClass": "future-logo",
-      "date": "2026-11-02T00:00:00.000Z",
-      "label": "Recent research",
-      "readingTime": "Research paper",
-      "title": "Artificial intelligence-enabled healthcare access and user experience: comparative institutional analysis and survey evidence from China",
-      "url": "https://doi.org/10.3389/fpubh.2026.1977062",
-      "summary": "Background Regulatory entry and public experience describe different aspects of artificial intelligence-enabled healthcare access. Methods This health policy study compares institutional arrangements in China, the United States, and the European Union, examines the coverage of equity-related evidence, and analyses an…",
-      "designValue": "Review emerging evidence",
-      "addedAt": "2026-11-02T23:06:20.464Z"
     },
     {
       "id": "daily-424d9384d1c3",
