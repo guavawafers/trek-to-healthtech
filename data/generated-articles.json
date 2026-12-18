@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:44:42.859Z",
+  "updatedAt": "2026-12-18T19:45:33.657Z",
   "articles": [
     {
       "id": "daily-3e2b3653f7d8",
@@ -15,6 +15,21 @@
       "summary": "TL;DR: Quick Engineering Breakdown Best for Lean Budgets &amp; AI-Driven Telehealth:...",
       "designValue": "Track emerging product signals",
       "addedAt": "2026-11-19T22:39:58.315Z"
+    },
+    {
+      "id": "daily-85b47036f579",
+      "type": "industry",
+      "source": "DEV Community",
+      "sourceMark": "DEV",
+      "sourceClass": "market-logo",
+      "date": "2026-12-18T07:03:09Z",
+      "label": "Recent industry read",
+      "readingTime": "7 min read",
+      "title": "Designing Approval Gates and Audit Trails for Healthcare AI Agents",
+      "url": "https://dev.to/startupcafe/designing-approval-gates-and-audit-trails-for-healthcare-ai-agents-6ec",
+      "summary": "Replay an AI agent action log and ask five questions of every record: right role, approved first, different people, same content, one patient. Includes a Python script.",
+      "designValue": "Track emerging product signals",
+      "addedAt": "2026-12-18T19:45:33.656Z"
     },
     {
       "id": "daily-ccf74a49161b",
@@ -167,21 +182,6 @@
       "addedAt": "2026-11-14T19:55:57.682Z"
     },
     {
-      "id": "daily-0d7eef07a590",
-      "type": "industry",
-      "source": "DEV Community",
-      "sourceMark": "DEV",
-      "sourceClass": "market-logo",
-      "date": "2026-11-05T11:51:17Z",
-      "label": "Recent industry read",
-      "readingTime": "4 min read",
-      "title": "Firefox for Healthcare Workers: EHR Navigation, Reference Lookups, and Clinical Workflow",
-      "url": "https://dev.to/weatherclockdash/firefox-for-healthcare-workers-ehr-navigation-reference-lookups-and-clinical-workflow-1pnb",
-      "summary": "Healthcare workers are power browser users. Between checking EHR systems, referencing clinical...",
-      "designValue": "Track emerging product signals",
-      "addedAt": "2026-11-05T21:28:02.910Z"
-    },
-    {
       "id": "daily-352103db4f45",
       "type": "research",
       "source": "International Journal of Advanced Research",
@@ -210,6 +210,21 @@
       "summary": "The Lower Earth Orbit (LEO) space satellite telecommunications systems can advance global health goals through the expansion of digital connectivity, thereby accelerating the adoption of digital health technologies and improving telehealth access worldwide. However, the increasing complexity and rapid…",
       "designValue": "Review emerging evidence",
       "addedAt": "2026-11-27T23:27:27.836Z"
+    },
+    {
+      "id": "daily-9c0a59fd5226",
+      "type": "research",
+      "source": "npj Parkinson's Disease",
+      "sourceMark": "CR",
+      "sourceClass": "future-logo",
+      "date": "2026-12-18T00:00:00.000Z",
+      "label": "Recent research",
+      "readingTime": "Research paper",
+      "title": "Freezing of gait in Parkinson’s disease: a mixed-methods study of patient experience and functional burden",
+      "url": "https://doi.org/10.1038/s41531-026-01643-x",
+      "summary": "Abstract Freezing of gait (FOG) is a debilitating symptom of Parkinson’s disease (PD) associated with mobility impairments and diminished quality of life. Despite clinical importance, little qualitative evidence exists to show how people with PD experience FOG in daily life. Forty-one participants with PD and FOG from…",
+      "designValue": "Review emerging evidence",
+      "addedAt": "2026-12-18T19:45:33.656Z"
     },
     {
       "id": "daily-424d9384d1c3",
