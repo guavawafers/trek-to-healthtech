@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:38:09.459Z",
+  "updatedAt": "2026-12-22T20:51:15.544Z",
   "articles": [
     {
       "id": "daily-3e2b3653f7d8",
@@ -212,6 +212,21 @@
       "addedAt": "2026-11-27T23:27:27.836Z"
     },
     {
+      "id": "daily-7c8ec67d199a",
+      "type": "research",
+      "source": "Australian Health Review",
+      "sourceMark": "CR",
+      "sourceClass": "future-logo",
+      "date": "2026-12-22T00:00:00.000Z",
+      "label": "Recent research",
+      "readingTime": "Research paper",
+      "title": "Usability framework to assess human research ethics and governance processes, and digital systems: a multicentre prospective medical advanced trainee survey",
+      "url": "https://doi.org/10.1071/ah26129",
+      "summary": "Objective The ethics and governance process is a cornerstone of medical research. Its usability is important in its success. There is little literature assessing the usability of the human ethics and governance research process, and its digital systems. We propose a usability framework, and demonstrate its utility in…",
+      "designValue": "Review emerging evidence",
+      "addedAt": "2026-12-22T20:51:15.542Z"
+    },
+    {
       "id": "daily-9c0a59fd5226",
       "type": "research",
       "source": "npj Parkinson's Disease",
@@ -345,21 +360,6 @@
       "summary": "ABSTRACT Introduction Peritoneal dialysis has increasingly incorporated digital health resources over the past decade, particularly tools designed to support remote monitoring and self‑care. This integrative review aims to describe how digital applications are used by people undergoing peritoneal dialysis and to…",
       "designValue": "Review emerging evidence",
       "addedAt": "2026-11-13T21:25:32.005Z"
-    },
-    {
-      "id": "daily-48c9c0936d0a",
-      "type": "research",
-      "source": "Iconic Research and Engineering Journals",
-      "sourceMark": "CR",
-      "sourceClass": "future-logo",
-      "date": "2026-11-08T00:00:00.000Z",
-      "label": "Recent research",
-      "readingTime": "Research paper",
-      "title": "Beyond Appointment Booking: Designing an Integrated Patient-Centric Digital Healthcare Journey for Apollo SAGE Hospitals, Bhopal",
-      "url": "https://doi.org/10.64388/ire1724938",
-      "summary": "Recent research by Satyud Deb.",
-      "designValue": "Review emerging evidence",
-      "addedAt": "2026-11-08T19:41:12.043Z"
     }
   ]
 }
