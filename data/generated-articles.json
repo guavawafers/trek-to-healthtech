@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:39:16.808Z",
+  "updatedAt": "2026-12-25T20:33:21.795Z",
   "articles": [
     {
       "id": "daily-3e2b3653f7d8",
@@ -15,6 +15,21 @@
       "summary": "TL;DR: Quick Engineering Breakdown Best for Lean Budgets &amp; AI-Driven Telehealth:...",
       "designValue": "Track emerging product signals",
       "addedAt": "2026-11-19T22:39:58.315Z"
+    },
+    {
+      "id": "daily-646de7b674cf",
+      "type": "industry",
+      "source": "DEV Community",
+      "sourceMark": "DEV",
+      "sourceClass": "market-logo",
+      "date": "2026-12-25T01:11:59Z",
+      "label": "Recent industry read",
+      "readingTime": "5 min read",
+      "title": "Building With the Hi Doctor MCP Server: Bringing EU Telehealth Into AI Assistants",
+      "url": "https://dev.to/hidoctor/building-with-the-hi-doctor-mcp-server-bringing-eu-telehealth-into-ai-assistants-4079",
+      "summary": "How the open Hi Doctor MCP server lets Claude, ChatGPT, Cursor and VS Code work with a patient...",
+      "designValue": "Track emerging product signals",
+      "addedAt": "2026-12-25T20:33:21.793Z"
     },
     {
       "id": "daily-920860834d33",
@@ -165,21 +180,6 @@
       "summary": "A patient moves an appointment from Tuesday to Thursday. The portal shows Thursday, but an SMS queued...",
       "designValue": "Track emerging product signals",
       "addedAt": "2026-11-26T23:51:00.910Z"
-    },
-    {
-      "id": "daily-d9c05126f368",
-      "type": "industry",
-      "source": "DEV Community",
-      "sourceMark": "DEV",
-      "sourceClass": "market-logo",
-      "date": "2026-11-23T22:12:12Z",
-      "label": "Recent industry read",
-      "readingTime": "3 min read",
-      "title": "Building Digital Healthcare Solutions: How Technology Can Improve Healthcare in Bangladesh",
-      "url": "https://dev.to/b_llcg/building-digital-healthcare-solutions-how-technology-can-improve-healthcare-in-bangladesh-aa4",
-      "summary": "Building Digital Healthcare Solutions: How Technology Can Improve Healthcare in...",
-      "designValue": "Track emerging product signals",
-      "addedAt": "2026-11-24T02:12:05.478Z"
     },
     {
       "id": "daily-352103db4f45",
